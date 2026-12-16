@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#efebe4" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="아티클.zip" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>아티클.zip</title>
+    <!-- 링크 공유 미리보기 (카카오톡·iMessage·슬랙 등) -->
+    <meta name="description" content="국내 테크 기업 디자인 블로그의 새 글을 매일 한 곳에서 모아봐요." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="아티클.zip" />
+    <meta property="og:title" content="아티클.zip — 디자인 아티클, 한 곳에서" />
+    <meta property="og:description" content="국내 테크 기업 디자인 블로그의 새 글을 매일 한 곳에서 모아봐요." />
+    <meta property="og:url" content="https://article-zip.vercel.app/" />
+    <meta property="og:image" content="https://article-zip.vercel.app/og-logo.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="아티클.zip 로고" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="아티클.zip — 디자인 아티클, 한 곳에서" />
+    <meta name="twitter:description" content="국내 테크 기업 디자인 블로그의 새 글을 매일 한 곳에서 모아봐요." />
+    <meta name="twitter:image" content="https://article-zip.vercel.app/og-logo.png" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- Vercel Web Analytics: 배포된 사이트에서만 로드 (로컬 개발 서버에선 건너뜀) -->
+    <script>
+      if (location.hostname.endsWith('vercel.app')) {
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+        var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.appendChild(s);
+      }
+    </script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-zip" aria-label="아티클.zip">.zip</span>
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" id="searchBtn" aria-label="검색">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>
+          </button>
+          <button class="icon-btn" id="refreshBtn" aria-label="새로고침">
+            <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66" /><path d="M20 4v4.5h-4.5" /></svg>
+          </button>
+        </div>
+        <div class="search-wrap" id="searchWrap">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>
+          <input id="searchInput" type="search" placeholder="제목, 요약, 회사로 검색" autocomplete="off" />
+        </div>
+      </header>
+
+      <main id="view" class="view"></main>
+
+      <nav class="tabbar" role="tablist">
+        <button class="tab is-active" data-tab="feed" role="tab">
+          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" /><path d="M8 9h8M8 13h8M8 17h5" /></svg>
+          <span>피드</span>
+        </button>
+        <button class="tab" data-tab="saved" role="tab">
+          <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9-9.6C2 7.6 4.2 4.5 7.4 4.5c1.9 0 3.5 1 4.6 2.6 1.1-1.6 2.7-2.6 4.6-2.6 3.2 0 5.4 3.1 4.4 6.4-1.5 5-9 9.6-9 9.6z" /></svg>
+          <span>저장함</span><i class="tab-badge" id="savedBadge"></i>
+        </button>
+        <button class="tab" data-tab="links" role="tab">
+          <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></svg>
+          <span>추가</span>
+        </button>
+        <button class="tab" data-tab="sources" role="tab">
+          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="2" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="2" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2" /></svg>
+          <span>소스</span>
+        </button>
+        
+      </nav>
+
+      <div class="toast" id="toast" role="status"></div>
+    </div>
+
+    <script src="/main.js" type="module"></script>
+  </body>
+</html>

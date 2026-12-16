@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/articles.mjs": {
+      "maxDuration": 30
+    }
+  },
+  "regions": [
+    "icn1"
+  ]
+}
