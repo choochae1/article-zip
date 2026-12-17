@@ -43,6 +43,7 @@ export const SOURCES = [
   },
   { id: 'woowahan', name: '배달의민족', color: '#2AC1BC', home: 'https://techblog.woowahan.com/', type: 'rss', feed: 'https://techblog.woowahan.com/feed/', relay: true },
   { id: 'kurly', name: '컬리', color: '#5F0080', home: 'https://helloworld.kurly.com/', type: 'rss', feed: 'https://helloworld.kurly.com/rss.xml', relay: true },
+  { id: 'thinknote', name: '씽크노트', color: '#1F3A5F', home: 'https://think-note.com/', type: 'rss', feed: 'https://think-note.com/feed/' },
   { id: 'toss', name: '토스', color: '#3182F6', home: 'https://toss.tech/category/design', type: 'rss', feed: 'https://toss.tech/rss.xml' },
   { id: 'naver', name: '네이버', color: '#03C75A', home: 'https://fficial.naver.com/curation', type: 'link', reason: '스크립트로 렌더링되는 페이지라 바로가기로 제공' },
   { id: 'line', name: '라인', color: '#06C755', home: 'https://design.lycorp.co.jp/ko/articles', type: 'link', reason: '자동 수집 차단(403)' },
