@@ -1,4 +1,4 @@
-// 수집 대상 21곳. type: rss | nextdata | json | html | link(바로가기)
+// 수집 대상 22곳. type: rss | nextdata | json | html | link(바로가기)
 // designOnly: 이미 디자인 카테고리만 가져오는 소스
 
 // 리스트형 HTML에서 <li>/<a> 블록 단위로 글을 뽑는 헬퍼
